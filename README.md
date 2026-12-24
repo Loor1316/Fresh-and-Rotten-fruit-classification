@@ -28,6 +28,9 @@ I reorganized and balanced the dataset and divided it into training, validation,
 
 Dataset source: Kaggle (https://www.kaggle.com/)
 
+The dataset used in this project is available here:
+[Download the dataset from Google Drive](https://drive.google.com/drive/folders/1cTQRgLIovOXYMPNHmK1HzPgKeORzEVlW?usp=drive_link)
+
 ## Results
 
 | Model | Test Accuracy |
@@ -45,14 +48,25 @@ I developed the project in Google Colab using Python, TensorFlow, Keras, NumPy, 
 ## Project File
 
 The full project code and results are available in:
+`LOOR_HAMED_MIT_Project_with_explanations.ipynb`
 
-`LOOR_HAMED_MIT_Project.ipynb`
+## How to Run the Project
 
+1. Open LOOR_HAMED_MIT_Project_with_explanations.ipynb in Google Colab.
+2. Download the dataset using the Google Drive link above.
+3. Extract the dataset and upload it to your own Google Drive.
+4. Mount Google Drive in Google Colab.
+5. Update the dataset and model paths to match your own Google Drive folders.
+6. Run the notebook cells in order to prepare the dataset, train the models, and evaluate their performance.
+
+I recommend using a GPU runtime for model training.
+
+The notebook also includes saved outputs, allowing readers to review the results without retraining the models.
 Some paths in the project point to my Google Drive, so they need to be changed if the code is run in a different environment.
 
 ## AI Assistance
 
-I used ChatGPT as a learning and technical support tool to better understand deep learning concepts, troubleshoot errors, review parts of my code, and correct issues involving dataset organization and saving and loading models.
+I used ChatGPT as a learning and technical support tool to better understand deep learning concepts, troubleshoot errors.
 
 ## Sources
 

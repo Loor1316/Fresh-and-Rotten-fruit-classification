@@ -66,8 +66,7 @@ Some paths in the project point to my Google Drive, so they need to be changed i
 
 ## AI Assistance
 
-I used ChatGPT as a learning and technical support tool to better understand deep learning concepts, troubleshoot errors.
-
+I used ChatGPT as a learning and technical support tool to better understand deep learning concepts and troubleshoot errors.
 ## Sources
 
 - Dataset: Kaggle — https://www.kaggle.com/
